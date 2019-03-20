@@ -5,10 +5,10 @@ Investigations began with the synthesis of the original active hit, OSTBS83 by J
 ![](https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Synthesis%20of%20OSTBS83.png)
 
 ### Relevant Lab book links
-Nitration - [JBG25-2](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/OTMuNnw2NTUvNzIvVHJlZU5vZGUvMTAwMjI1NTY0OXwyMzcuNg==#)
+Nitration - [JBG25-2](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/OTMuNnw2NTUvNzIvVHJlZU5vZGUvMTAwMjI1NTY0OXwyMzcuNg==)
 
-Reduction - [JBG26-2](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/MTEwLjV8NjU1Lzg1L1RyZWVOb2RlLzM0ODU1ODUxMzR8MjgwLjU=)
+Reduction - [JBG26-2](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/OTYuMnw2NTUvNzQvVHJlZU5vZGUvMzcxNTMyNDM5M3wyNDQuMg==)
 
-Hydrolysis - [JBG27-1](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/OTYuMnw2NTUvNzQvVHJlZU5vZGUvMzcxNTMyNDM5M3wyNDQuMg==)
+Hydrolysis - [JBG27-1](https://au-mynotebook.labarchives.com/)
 
-Acylation - [JBG29-4](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/OTYuMnw2NTUvNzQvVHJlZU5vZGUvMzcxNTMyNDM5M3wyNDQuMg==)
+Acylation - [JBG29-4](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/MTEwLjV8NjU1Lzg1L1RyZWVOb2RlLzM0ODU1ODUxMzR8MjgwLjU=)
