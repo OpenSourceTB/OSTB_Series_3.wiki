@@ -17,3 +17,6 @@
 
 [Toxicity](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Toxicity)
 
+## Relevant and Desirable Compounds
+
+[Compounds Relevant to Series 3](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Compounds-Relevant-to-Series-3)
