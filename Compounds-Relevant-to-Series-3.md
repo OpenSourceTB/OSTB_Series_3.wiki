@@ -22,3 +22,11 @@ Human cytomegalovirus (HCMV) is an ubiquitous beta-herpesvirus. HCMV encodes US2
 <p align="center">
   <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/Compounds%20Relevant%20to%20Series%203/Fig%203%20-%20H3%20receptor%20antagonists%202012.png" align="center" height="250" width="475" 
 </p>
+
+## **Example 4**
+
+Diaryl piperazinoacetamide compounds displaying antimuscarinic activity were [patented in 1994](https://worldwide.espacenet.com/publicationDetails/originalDocument?CC=EP&NR=0585500A1&KC=A1&FT=D&ND=&date=19940309&DB=&locale=en_EP) by Merrell Dow Pharmaceuticals Inc. 
+
+<p align="center">
+  <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/Compounds%20Relevant%20to%20Series%203/Fig%204%20-%20Antimuscarinic%20agents.png" align="center" height="250" width="475" 
+</p>
