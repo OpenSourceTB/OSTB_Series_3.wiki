@@ -14,3 +14,11 @@ Human cytomegalovirus (HCMV) is an ubiquitous beta-herpesvirus. HCMV encodes US2
 <p align="center">
   <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/Compounds%20Relevant%20to%20Series%203/Fig%202%20-%20L%C3%BCckmann%20and%20Amarandi.png" align="center" height="300" width="460" 
 </p>
+
+## **Example 3**
+
+[A patent from 2012](https://worldwide.espacenet.com/publicationDetails/originalDocument?CC=WO&NR=2012114348A1&KC=A1&FT=D&ND=&date=20120830&DB=&locale=) filed by Suven Life Sciences Limited in Hyderabad, India describes the invention of a series of compounds which function as Histamine H3 receptor antagonists. Their activity presents uses in the treatment of cognitive disorders including dementia, epilepsy and attention deficit disorder (ADHD). Representative compounds with structural similarities to [OSTBS83](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/What-is-OSTB-Series-3) are displayed in **Figure 3**. 
+
+<p align="center">
+  <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/Compounds%20Relevant%20to%20Series%203/Fig%203%20-%20H3%20receptor%20antagonists%202012.png" align="center" height="250" width="475" 
+</p>
