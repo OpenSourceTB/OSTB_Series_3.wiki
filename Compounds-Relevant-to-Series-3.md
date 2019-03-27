@@ -1,1 +1,16 @@
-This is the place to note other known compounds with structural similarities to OSTB Series 3, particularly those that have not yet been evaluated for anti-tubercular activity.
+This is the place to note other known compounds with structural similarities (_clearly highlight these_) to OSTB Series 3, particularly those that have not yet been evaluated for anti-tubercular activity.
+
+## **Example 1**
+[_Hamada et al_. in 1978](https://doi.org/10.1248/yakushi1947.98.12_1597) described the relationship between chemical structure and the pharmacological activity of a series of aminosubstituted acetamidodiphenyl ethers. The compounds synthesised and evaluated are summarised in **Figure 1** and are structurally very similar to [OSTBS83](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/What-is-OSTB-Series-3). They were all found to display anti-acetylcholine and anti-histamine activity, with papaverine like action. Derivatives with the aminoacetamide group _para_ to the oxygen bridge or with the substituent on the phenyl ring _ortho_ rather than _para_ or _meta_ were found to have stronger activity. Compound **6f** was further examined and found to suppress intestinal smooth muscle contraction exerted by barium chloride and 5-hydroxytryptamine (5-HT) to a greater extent than papaverine. Additionally, specificity for digestive smooth muscles was observed, rather than activity against tracheal smooth muscle. 
+
+<p align="center">
+  <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/Compounds%20Relevant%20to%20Series%203/Fig%201%20-%20Hamada%201978.png" align="center" height="375" width="460" 
+</p>
+
+## **Example 2**
+
+Human cytomegalovirus (HCMV) is an ubiquitous beta-herpesvirus. HCMV encodes US28, a G protein-coupled receptor which binds and scavenges CC-chemokines. The virus is thought to interfere with the hosts immune system by hijacking chemokine signalling pathways. _[Lückmann et al. reported in 2017](https://onlinelibrary.wiley.com/doi/full/10.1111/cbdd.12848)_ that **ZINC38535746** functions as an inverse agonist of US28 after a virtual screen of more than 12 million commercially available small molecules. **ZINC38535746** was found to be more potent than **VUF2274** (_a known US28 inverse agonist_). The study also revealed an agonist; **ZINC36408696** containing a piperazine core. More recently, _[Amarandi et al](https://doi.org/10.1016/j.ejmech.2018.05.053)_. screened a library of 78 compounds with structural similarities to **ZINC38535746** in the hope of finding new generation US28 ligands which are more potent. Some of the analogues reported to display inverse agonist activity are shown in **Figure 2**. 
+
+<p align="center">
+  <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/Compounds%20Relevant%20to%20Series%203/Fig%202%20-%20L%C3%BCckmann%20and%20Amarandi.png" align="center" height="300" width="460" 
+</p>
