@@ -30,3 +30,12 @@ Diaryl piperazinoacetamide compounds displaying antimuscarinic activity were [pa
 <p align="center">
   <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/Compounds%20Relevant%20to%20Series%203/Fig%204%20-%20Antimuscarinic%20agents.png" align="center" height="250" width="475" 
 </p>
+
+## **Example 5**
+
+_[Seley-Radtke et al](https://doi.org/10.1016/j.bmc.2015.09.033b)_. reported a series of dual HCMV and varicella zoster virus (VZV) inhibitors containing a _N_-(4-phenoxyphenyl)acetamide core. Although the mode of action of these compounds remains unclear, SAR studies revealed that the _N_-(4-phenoxy-phenyl)acetamide side chain of the uracil is key for biological activity. 
+
+<p align="center">
+  <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/Compounds%20Relevant%20to%20Series%203/Fig%205%20-%20Anti-HCMV%20and%20VZV%20agents.png" align="center" height="300" width="300" 
+</p>
+
