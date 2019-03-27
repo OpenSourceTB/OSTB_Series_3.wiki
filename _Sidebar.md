@@ -20,3 +20,5 @@
 ## Relevant and Desirable Compounds
 
 [Closely Related Classes of Compounds](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Closely-Related-Classes-of-Compounds)
+
+[The Surrounding Chemical Space](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/The-Surrounding-Chemical-Space)
