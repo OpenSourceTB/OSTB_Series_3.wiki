@@ -1,0 +1,1 @@
+This is the place to note known compounds with structural similarities (> 70%) to [OSTBS83](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/What-is-OSTB-Series-3), particularly those that have not yet been evaluated for anti-tubercular activity.
