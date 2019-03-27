@@ -19,4 +19,4 @@
 
 ## Relevant and Desirable Compounds
 
-[Compounds Relevant to Series 3](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Compounds-Relevant-to-Series-3)
+[Closely Related Classes of Compounds](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Closely-Related-Classes-of-Compounds)
