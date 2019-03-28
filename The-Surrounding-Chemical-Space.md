@@ -7,7 +7,7 @@ This is the place to note known compounds with structural similarities (> 75%) t
 ## Compounds with 100-75% structural similarity to OSTBS83
 
 <p align="center">
-  <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/The%20Surrounding%20Chemical%20Space/Compounds%20similar%20to%20OSTBS83%20screened%20for%20biological%20activity.png" height="750" width="875" 
+  <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/The%20Surrounding%20Chemical%20Space/Compounds%20similar%20to%20OSTBS83%20screened%20for%20biological%20activity.png" height="650" width="775" 
 </p>
 
 **References:** </p>
