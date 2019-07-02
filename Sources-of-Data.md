@@ -2,6 +2,8 @@
 
 [Google sheet of all OSTB compounds ](https://docs.google.com/spreadsheets/d/1z2cjYPx4elBNuZOQjKd0Gn4aTQMz_W58dztc1uYSpZg/edit?usp=sharing)
 
+[Sister sheet explaining column headings (i.e. assays used)](https://docs.google.com/spreadsheets/d/1bjVJDGgUuCTCo8JYJSlWtUiQ_G3OAtqGP1lmiisFs08/edit?usp=sharing)
+
 ## Lab Notebooks
 
 [Jessica Baiget's Labarchives ELN ](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/MC4wfDY1NS8wL1RyZWVOb2RlLzE5NjQ5Nzc1OHwwLjA=)
