@@ -8,5 +8,6 @@ Similar to active TB, patients with NR latent TB are treated with a [course of a
 * [Oxathiazolones](https://doi.org/10.1038/nature08357)
 * [Oxyphenbutazone](https://doi.org/10.1073/pnas.1214188109.) – NSAID
 
-
+## Relevant Publications 
+[Streptomycin-Starved Mycobacterium tuberculosis 18b, a Drug Discovery Tool for Latent Tuberculosis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3486556/)
 
