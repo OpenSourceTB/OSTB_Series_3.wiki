@@ -9,5 +9,10 @@ Similar to active TB, patients with NR latent TB are treated with a [course of a
 * [Oxyphenbutazone](https://doi.org/10.1073/pnas.1214188109.) – NSAID
 
 ## Relevant Publications 
+
+### Models of Latent TB
+
 [Streptomycin-Starved Mycobacterium tuberculosis 18b, a Drug Discovery Tool for Latent Tuberculosis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3486556/)
+
+[An in vitro model for sequential study of shiftdown of Mycobacterium tuberculosis through two stages of nonreplicating persistence.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC174037/)
 
