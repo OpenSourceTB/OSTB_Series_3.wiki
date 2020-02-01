@@ -12,7 +12,12 @@ Similar to active TB, patients with NR latent TB are treated with a [course of a
 
 ### Models of Latent TB
 
+[Dormancy of Mycobacterium tuberculosis and Latency of Disease - L. G. Wayne](https://link.springer.com/content/pdf/10.1007%2FBF02111491.pdf)
+
 [Streptomycin-Starved Mycobacterium tuberculosis 18b, a Drug Discovery Tool for Latent Tuberculosis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3486556/)
 
 [An in vitro model for sequential study of shiftdown of Mycobacterium tuberculosis through two stages of nonreplicating persistence.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC174037/)
 
+[Nonreplicating Persistence of Mycobacterium Tuberculosis](https://www.annualreviews.org/doi/full/10.1146/annurev.micro.55.1.139?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub%3Dpubmed)
+
+[Evaluation of a nutrient starvation model of Mycobacterium tuberculosis persistence by gene and protein expression proﬁling](https://onlinelibrary.wiley.com/doi/epdf/10.1046/j.1365-2958.2002.02779.x)
