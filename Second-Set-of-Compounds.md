@@ -20,7 +20,10 @@ MIC data extracted from the BD EpiCenter™ software showed resistance, with >40
   <img src="https://github.com/OpenSourceTB/OSTB_Series_3/blob/master/Wiki%20Files/Structure%20activity%20relationships/Second%20set%20of%20compounds/Table%202%20-%20Linker%20modification%20MIC%20DS%2C%20DR%20and%20H37Rv%20-%20Replicating.png" align="center" height="250" width="900" 
 </p>
 
-**Resistance was also observed in the biofilms, with MIC values at > 40 µM.**
+
+**MIC results for DS, DR and H37Rv biofilms**
+
+Resistance was also observed in the biofilms, with MIC values at > 40 µM.
 
 **Table 3.** MIC results for targets tested against DS, DR and H37Rv biofilms (_Aromatic modification_)
 
