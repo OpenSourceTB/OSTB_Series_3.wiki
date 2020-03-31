@@ -17,6 +17,8 @@
 
 [Toxicity](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Toxicity)
 
+[Second Set of Compounds](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Second-Set-of-Compounds)
+
 ## Relevant and Desirable Compounds
 
 [The Surrounding Chemical Space](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/The-Surrounding-Chemical-Space)
