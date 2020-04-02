@@ -2,7 +2,7 @@
 
 Environmental models involve exposing the bacteria to a microenvironment like that encountered during infection. This includes hypoxia to mimic the environment of the granuloma [1-3], nutrient deprivation to mimic the lack of nutrients [4], low pH by growth in an acidic medium [5] or treatment with reactive nitrogen species (i.e nitric oxide)[6] to give a non-replicating (NR) and antibiotic tolerant state. Additionally, these stresses can be combined to generate dormant _M.tb_ cells for high-throughput screening for drug development [7]. This is a particularly attractive strategy as most single stress dormancy models fail to produce truly dormant _M.tb_ cells. 
 
-Additionally, a streptomycin (STR)-dependent _M.tb_ strain 18b which enters a NR state in the absence of STR has been developed as a model for evaluating drugs against dormant bacilli [8,9]. A carbon starvation model has also been reported for the NR state [10]. This assay can help identify compounds with activity against both R and NR M.tb in addition to those that inhibit the transition of the dormant bacilli to the R state.
+Additionally, a streptomycin (STR)-dependent _M.tb_ strain 18b which enters a NR state in the absence of STR has been developed as a model for evaluating drugs against dormant bacilli [8,9]. A carbon starvation model has also been reported for the NR state [10]. This assay can help identify compounds with activity against both R and NR _M.tb_ in addition to those that inhibit the transition of the dormant bacilli to the R state.
 
 Another strategy is to use a stochastic persister model in which a small sub-population of antibiotic tolerant bacteria known a persisters exist within a larger genetically identical antibiotic susceptible bacterial population [11]. Persisters are resistant to antibiotic treatment and have been described in numerous bacterial species including _M.tb_.[12] In the absence of antibiotics, the bacteria can be revived. Therefore, understanding the role of persisters is crucial in the development of antibiotics as during treatment for TB, a sub-population of the bacteria survives [13].
 
@@ -10,7 +10,7 @@ Similar to drug resistant bacteria, persisters are able to survive exposure to a
 
 **References**
 
-1. Wayne, L. G., and L. G. Hayes, _Infect. Immun._ 1996, **64**, 2062–2069. _An in vitro model for sequential study of shiftdown of Mycobacterium tuberculosis through two stages of nonreplicating persistence._
+1. L. G. Wayne, and L. G. Hayes, _Infect. Immun._ 1996, **64**, 2062–2069. _An in vitro model for sequential study of shiftdown of Mycobacterium tuberculosis through two stages of nonreplicating persistence._
 
 2. L. G. Wayne and C. D. Sohaskey, _Annu. Rev. Microbiol._ 2001, **55**, 139-163. _Nonreplicating persistence of Mycobacterium tuberculosis._ 
 
