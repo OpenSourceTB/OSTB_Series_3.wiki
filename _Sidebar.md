@@ -1,6 +1,8 @@
 ## Background
 [Latent TB](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Latent-TB)
 
+[Models of Non-replicating M.tb](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Models-of-Non-Replicating-M.tb)
+
 [What is OSTB Series 3](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/What-is-OSTB-Series-3)
 
 [Aims & Objectives](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Aims-&-Objectives)
