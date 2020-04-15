@@ -3,7 +3,7 @@
 
 [Models of Non-replicating M.tb](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Models-of-Non-Replicating-M.tb)
 
-[OSTB Series 3](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/What-is-OSTB-Series-3)
+[OSTB Series 3](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/OSTB-Series-3)
 
 [Aims & Objectives](https://github.com/OpenSourceTB/OSTB_Series_3/wiki/Aims-&-Objectives)
 
